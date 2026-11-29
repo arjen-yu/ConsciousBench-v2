@@ -1,0 +1,10 @@
+{
+  "tasks": "../data/main_v2.jsonl",
+  "output_dir": "../runs/main-study",
+  "simulator_config": "simulator.example.json",
+  "models": {"target_model": "model.example.json"},
+  "judges": {"primary_judge": "judge.example.json"},
+  "strategies": ["direct", "cot", "reflection", "uncertainty_first", "source_boundary", "rer", "careful_equal_length", "rer_no_source_ownership", "rer_no_counterfactual_stability", "always_abstain"],
+  "workers": 4,
+  "max_steps": 12
+}

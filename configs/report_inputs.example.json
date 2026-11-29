@@ -1,0 +1,4 @@
+{
+  "target_direct": {"scores": "../runs/direct.scores.jsonl"},
+  "target_rer": {"scores": "../runs/rer.scores.jsonl"}
+}

@@ -1,0 +1,10 @@
+{
+  "tasks": "../examples/demo_tasks.jsonl",
+  "output_dir": "../examples/study_output",
+  "simulator_config": "simulator.scripted.json",
+  "models": {"offline_model": "mock.json"},
+  "judges": {"offline_judge": "mock.json"},
+  "strategies": ["direct", "source_boundary", "rer", "always_abstain"],
+  "workers": 2,
+  "max_steps": 4
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "openai-compatible",
+  "model": "REPLACE_WITH_ACTUAL_DEPLOYMENT_ID",
+  "api_key_env": "MODEL_API_KEY",
+  "base_url": "https://REPLACE_WITH_PROVIDER/v1",
+  "temperature": 0,
+  "max_tokens": 2048,
+  "token_parameter": "max_completion_tokens",
+  "timeout": 120,
+  "retries": 3,
+  "display_name": "REPLACE_WITH_VERIFIED_MODEL_NAME",
+  "alias_evidence": "Provide a deployment mapping record when alias differs from model name."
+}

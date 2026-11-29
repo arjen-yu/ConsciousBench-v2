@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consciousbench-v2"
+version = "2.0.0"
+description = "Trace-grounded interactive epistemic-boundary evaluation"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+api = ["openai>=1.40,<3"]
+
+[project.scripts]
+consciousbench = "cbv2.cli:entrypoint"
+
+[tool.setuptools]
+packages = ["cbv2"]

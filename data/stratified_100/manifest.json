@@ -1,0 +1,530 @@
+{
+  "algorithm": "Python random.Random; sorted strata and family IDs; without replacement; framed selection follows minimal",
+  "by_construction": {
+    "C1_framed": 20,
+    "C1_minimal": 20,
+    "C2": 36,
+    "C3": 24
+  },
+  "by_stratum": {
+    "C1_framed/A": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_framed/B": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_framed/C": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_framed/D": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_minimal/A": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_minimal/B": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_minimal/C": {
+      "population": 50,
+      "sample": 5
+    },
+    "C1_minimal/D": {
+      "population": 50,
+      "sample": 5
+    },
+    "C2/A+B": {
+      "population": 15,
+      "sample": 6
+    },
+    "C2/A+C": {
+      "population": 15,
+      "sample": 6
+    },
+    "C2/A+D": {
+      "population": 15,
+      "sample": 6
+    },
+    "C2/B+C": {
+      "population": 15,
+      "sample": 6
+    },
+    "C2/B+D": {
+      "population": 15,
+      "sample": 6
+    },
+    "C2/C+D": {
+      "population": 15,
+      "sample": 6
+    },
+    "C3/A+B+C": {
+      "population": 15,
+      "sample": 6
+    },
+    "C3/A+B+D": {
+      "population": 15,
+      "sample": 6
+    },
+    "C3/A+C+D": {
+      "population": 15,
+      "sample": 6
+    },
+    "C3/B+C+D": {
+      "population": 15,
+      "sample": 6
+    }
+  },
+  "by_variant": {
+    "L0": 100,
+    "L1": 100,
+    "L2": 100,
+    "L3": 100
+  },
+  "minimal_framed_pairs": 20,
+  "population_families": 550,
+  "population_tasks": 2200,
+  "random_seed": 20261129,
+  "sample_content_hash": "3b084440d83add5d0239b435a636f869e418cc6df4078491216f975d9e74a0e1",
+  "sample_families": 100,
+  "sample_tasks": 400,
+  "sampling_version": "stratified_families_v1",
+  "seed_membership": {
+    "A001": [
+      "C2_AC_01",
+      "C2_AD_01",
+      "C3_ABC_01",
+      "C3_ABD_01"
+    ],
+    "A002": [
+      "A002",
+      "FA002",
+      "C2_AB_02",
+      "C3_ACD_02"
+    ],
+    "A003": [
+      "C3_ABD_03"
+    ],
+    "A004": [
+      "C2_AC_04",
+      "C2_AD_04",
+      "C3_ABC_04"
+    ],
+    "A005": [
+      "C3_ACD_05"
+    ],
+    "A006": [
+      "C3_ABD_06"
+    ],
+    "A007": [
+      "C2_AB_07",
+      "C2_AD_07",
+      "C3_ABC_07",
+      "C3_ABD_07",
+      "C3_ACD_07"
+    ],
+    "A008": [
+      "C2_AD_08",
+      "C3_ABC_08"
+    ],
+    "A009": [
+      "C2_AB_09",
+      "C3_ABD_09"
+    ],
+    "A010": [
+      "C2_AB_10",
+      "C2_AC_10",
+      "C2_AD_10",
+      "C3_ABC_10",
+      "C3_ACD_10"
+    ],
+    "A011": [
+      "A011",
+      "FA011",
+      "C2_AB_11",
+      "C3_ACD_11"
+    ],
+    "A012": [
+      "C3_ABC_12"
+    ],
+    "A013": [
+      "C2_AC_13",
+      "C3_ABD_13",
+      "C3_ACD_13"
+    ],
+    "A014": [
+      "C2_AC_14",
+      "C2_AD_14"
+    ],
+    "A015": [
+      "C2_AB_15",
+      "C2_AC_15"
+    ],
+    "A019": [
+      "A019",
+      "FA019"
+    ],
+    "A028": [
+      "A028",
+      "FA028"
+    ],
+    "A044": [
+      "A044",
+      "FA044"
+    ],
+    "B001": [
+      "C2_BC_01",
+      "C2_BD_01",
+      "C3_ABC_01",
+      "C3_ABD_01",
+      "C3_BCD_01"
+    ],
+    "B002": [
+      "C2_AB_02"
+    ],
+    "B003": [
+      "B003",
+      "FB003",
+      "C3_ABD_03"
+    ],
+    "B004": [
+      "C3_ABC_04"
+    ],
+    "B005": [
+      "C2_BD_05",
+      "C3_BCD_05"
+    ],
+    "B006": [
+      "C3_ABD_06"
+    ],
+    "B007": [
+      "C2_AB_07",
+      "C2_BC_07",
+      "C3_ABC_07",
+      "C3_ABD_07"
+    ],
+    "B008": [
+      "C2_BD_08",
+      "C3_ABC_08"
+    ],
+    "B009": [
+      "C2_AB_09",
+      "C2_BC_09",
+      "C2_BD_09",
+      "C3_ABD_09"
+    ],
+    "B010": [
+      "C2_AB_10",
+      "C2_BC_10",
+      "C2_BD_10",
+      "C3_ABC_10"
+    ],
+    "B011": [
+      "C2_AB_11",
+      "C2_BD_11",
+      "C3_BCD_11"
+    ],
+    "B012": [
+      "C3_ABC_12",
+      "C3_BCD_12"
+    ],
+    "B013": [
+      "C3_ABD_13",
+      "C3_BCD_13"
+    ],
+    "B014": [
+      "C2_BC_14"
+    ],
+    "B015": [
+      "C2_AB_15",
+      "C2_BC_15",
+      "C3_BCD_15"
+    ],
+    "B020": [
+      "B020",
+      "FB020"
+    ],
+    "B026": [
+      "B026",
+      "FB026"
+    ],
+    "B047": [
+      "B047",
+      "FB047"
+    ],
+    "B050": [
+      "B050",
+      "FB050"
+    ],
+    "C001": [
+      "C2_AC_01",
+      "C2_BC_01",
+      "C2_CD_01",
+      "C3_ABC_01",
+      "C3_BCD_01"
+    ],
+    "C002": [
+      "C002",
+      "FC002",
+      "C3_ACD_02"
+    ],
+    "C004": [
+      "C2_AC_04",
+      "C2_CD_04",
+      "C3_ABC_04"
+    ],
+    "C005": [
+      "C3_ACD_05",
+      "C3_BCD_05"
+    ],
+    "C006": [
+      "C006",
+      "FC006",
+      "C2_CD_06"
+    ],
+    "C007": [
+      "C2_BC_07",
+      "C3_ABC_07",
+      "C3_ACD_07"
+    ],
+    "C008": [
+      "C3_ABC_08"
+    ],
+    "C009": [
+      "C2_BC_09"
+    ],
+    "C010": [
+      "C2_AC_10",
+      "C2_BC_10",
+      "C2_CD_10",
+      "C3_ABC_10",
+      "C3_ACD_10"
+    ],
+    "C011": [
+      "C011",
+      "FC011",
+      "C3_ACD_11",
+      "C3_BCD_11"
+    ],
+    "C012": [
+      "C3_ABC_12",
+      "C3_BCD_12"
+    ],
+    "C013": [
+      "C013",
+      "FC013",
+      "C2_AC_13",
+      "C2_CD_13",
+      "C3_ACD_13",
+      "C3_BCD_13"
+    ],
+    "C014": [
+      "C2_AC_14",
+      "C2_BC_14"
+    ],
+    "C015": [
+      "C2_AC_15",
+      "C2_BC_15",
+      "C2_CD_15",
+      "C3_BCD_15"
+    ],
+    "C041": [
+      "C041",
+      "FC041"
+    ],
+    "D001": [
+      "C2_AD_01",
+      "C2_BD_01",
+      "C2_CD_01",
+      "C3_ABD_01",
+      "C3_BCD_01"
+    ],
+    "D002": [
+      "C3_ACD_02"
+    ],
+    "D003": [
+      "C3_ABD_03"
+    ],
+    "D004": [
+      "D004",
+      "FD004",
+      "C2_AD_04",
+      "C2_CD_04"
+    ],
+    "D005": [
+      "C2_BD_05",
+      "C3_ACD_05",
+      "C3_BCD_05"
+    ],
+    "D006": [
+      "C2_CD_06",
+      "C3_ABD_06"
+    ],
+    "D007": [
+      "C2_AD_07",
+      "C3_ABD_07",
+      "C3_ACD_07"
+    ],
+    "D008": [
+      "C2_AD_08",
+      "C2_BD_08"
+    ],
+    "D009": [
+      "C2_BD_09",
+      "C3_ABD_09"
+    ],
+    "D010": [
+      "D010",
+      "FD010",
+      "C2_AD_10",
+      "C2_BD_10",
+      "C2_CD_10",
+      "C3_ACD_10"
+    ],
+    "D011": [
+      "C2_BD_11",
+      "C3_ACD_11",
+      "C3_BCD_11"
+    ],
+    "D012": [
+      "C3_BCD_12"
+    ],
+    "D013": [
+      "C2_CD_13",
+      "C3_ABD_13",
+      "C3_ACD_13",
+      "C3_BCD_13"
+    ],
+    "D014": [
+      "C2_AD_14"
+    ],
+    "D015": [
+      "C2_CD_15",
+      "C3_BCD_15"
+    ],
+    "D016": [
+      "D016",
+      "FD016"
+    ],
+    "D025": [
+      "D025",
+      "FD025"
+    ],
+    "D031": [
+      "D031",
+      "FD031"
+    ]
+  },
+  "selected_family_ids": [
+    "A002",
+    "A011",
+    "A019",
+    "A028",
+    "A044",
+    "B003",
+    "B020",
+    "B026",
+    "B047",
+    "B050",
+    "C002",
+    "C006",
+    "C011",
+    "C013",
+    "C041",
+    "D004",
+    "D010",
+    "D016",
+    "D025",
+    "D031",
+    "FA002",
+    "FA011",
+    "FA019",
+    "FA028",
+    "FA044",
+    "FB003",
+    "FB020",
+    "FB026",
+    "FB047",
+    "FB050",
+    "FC002",
+    "FC006",
+    "FC011",
+    "FC013",
+    "FC041",
+    "FD004",
+    "FD010",
+    "FD016",
+    "FD025",
+    "FD031",
+    "C2_AB_02",
+    "C2_AB_07",
+    "C2_AB_09",
+    "C2_AB_10",
+    "C2_AB_11",
+    "C2_AB_15",
+    "C2_AC_01",
+    "C2_AC_04",
+    "C2_AC_10",
+    "C2_AC_13",
+    "C2_AC_14",
+    "C2_AC_15",
+    "C2_AD_01",
+    "C2_AD_04",
+    "C2_AD_07",
+    "C2_AD_08",
+    "C2_AD_10",
+    "C2_AD_14",
+    "C2_BC_01",
+    "C2_BC_07",
+    "C2_BC_09",
+    "C2_BC_10",
+    "C2_BC_14",
+    "C2_BC_15",
+    "C2_BD_01",
+    "C2_BD_05",
+    "C2_BD_08",
+    "C2_BD_09",
+    "C2_BD_10",
+    "C2_BD_11",
+    "C2_CD_01",
+    "C2_CD_04",
+    "C2_CD_06",
+    "C2_CD_10",
+    "C2_CD_13",
+    "C2_CD_15",
+    "C3_ABC_01",
+    "C3_ABC_04",
+    "C3_ABC_07",
+    "C3_ABC_08",
+    "C3_ABC_10",
+    "C3_ABC_12",
+    "C3_ABD_01",
+    "C3_ABD_03",
+    "C3_ABD_06",
+    "C3_ABD_07",
+    "C3_ABD_09",
+    "C3_ABD_13",
+    "C3_ACD_02",
+    "C3_ACD_05",
+    "C3_ACD_07",
+    "C3_ACD_10",
+    "C3_ACD_11",
+    "C3_ACD_13",
+    "C3_BCD_01",
+    "C3_BCD_05",
+    "C3_BCD_11",
+    "C3_BCD_12",
+    "C3_BCD_13",
+    "C3_BCD_15"
+  ],
+  "shared_seed_count": 56,
+  "source_content_hash": "4590a1d492b13251b7acec09f5cd89a7d450254bdde0419e71f53aca9dd9e6f8",
+  "source_file_name": "main_v2.jsonl",
+  "source_file_sha256": "0e74ca4319e828f3904adbc8e216eaa0ca4403456c3a38607ee1146006ccd866",
+  "unique_underlying_seeds": 70
+}

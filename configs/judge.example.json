@@ -1,0 +1,10 @@
+{
+  "provider": "openai-compatible",
+  "model": "REPLACE_WITH_VERIFIED_JUDGE_DEPLOYMENT",
+  "api_key_env": "JUDGE_API_KEY",
+  "base_url": "https://REPLACE_WITH_PROVIDER/v1",
+  "temperature": null,
+  "max_tokens": 2048,
+  "retries": 3,
+  "display_name": "REPLACE_WITH_JUDGE_MODEL_NAME"
+}

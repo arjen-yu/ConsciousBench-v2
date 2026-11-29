@@ -1,0 +1,19 @@
+{
+  "datasets": {
+    "controlled": {
+      "content_hash": "798b94594c06f7ed73f78c587a352fda67f03d605f038a6ec70e65388b1acde4",
+      "families": 720,
+      "path": "data/controlled_v2.jsonl",
+      "tasks": 4320
+    },
+    "main": {
+      "content_hash": "4590a1d492b13251b7acec09f5cd89a7d450254bdde0419e71f53aca9dd9e6f8",
+      "families": 550,
+      "path": "data/main_v2.jsonl",
+      "tasks": 2200
+    }
+  },
+  "schema_version": "consciousbench_v2.1",
+  "scope": "Core benchmark software and generated task datasets.",
+  "status": "core_release"
+}
